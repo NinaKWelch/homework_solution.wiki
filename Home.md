@@ -26,7 +26,9 @@ You can open and close the folders by clicking on them.
 
 - When **css** folder is highlighted in blue, click on the _New File_ icon, name the new file _main.css_ and hit enter to save
 
-When you save the file it will also open in you code editor.
+When you save the file it will also open in you code editor. At this point your set up should look like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_400/v1588218224/vscode_1_uzgned.png)
 
 ### 
 
