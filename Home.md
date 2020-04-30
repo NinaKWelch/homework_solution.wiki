@@ -162,7 +162,6 @@ This is our **hero** section. Notice that you can use more than one class per el
 The homepage should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588224218/web_1_homjtx.png)
-
 ***
 
 ## Hero 
@@ -199,3 +198,7 @@ The `.hero p` and `.hero div.text-center p` are both [descendant selectors](http
 3. Save your document and refresh the browser window.
 
 The homepage should look like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588225276/web_2_jsmwpl.png)
+
+***
