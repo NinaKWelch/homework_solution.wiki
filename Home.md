@@ -159,7 +159,7 @@ This is our **hero** section. Notice that you can use more than one class per el
 
 7. View the changes to the layout in your browser (you should have this set up - instructions were in the email)
 
-It should look like this:
+The homepage should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588224218/web_1_homjtx.png)
 
@@ -192,4 +192,10 @@ It should look like this:
 }
 ```
 
-The `.hero > div` is called a [child combinator](https://www.w3schools.com/css/css_combinators.asp) and here, we are using it to apply styles to only those `div` elements that are direct descendants of the parent element (`div` with a class of `hero`). 
+The `.hero > div` is called a [child selector](https://www.w3schools.com/css/css_combinators.asp) and here, we are using it to apply styles to only those `div` elements that are direct descendants of the parent element (`div` with a class of `hero`). 
+
+The `.hero p` and `.hero div.text-center p` are both [descendant selectors](https://www.w3schools.com/css/css_combinators.asp).
+
+3. Save your document and refresh the browser window.
+
+The homepage should look like this:
