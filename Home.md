@@ -50,11 +50,44 @@ When you save the file it will also open in you code editor. At this point your 
 
 This is a standard reset for responsive layouts that change based on the screen size. 
 
-The `*` selector [selects all elements](https://www.w3schools.com/cssref/sel_all.asp), so here, every element on out HTML page will have a `box-sizing` property with a value of `border-box`. You can find more about this property [here](https://www.w3schools.com/css/css3_box-sizing.asp).
+The `*` selector [selects all elements](https://www.w3schools.com/cssref/sel_all.asp), so here, every element on out HTML page will have a `box-sizing` property with a value of `border-box`. You can find more about box-sizing [here](https://www.w3schools.com/css/css3_box-sizing.asp).
 
 `::before` and `::after` are [pseudo-elements](https://www.w3schools.com/css/css_pseudo_elements.asp) and they need to be specified here, so that the `box-sizing` will apply to them as well.
 
 Using `border-box` gives us better control over our responsive layouts. If we set a `width` property for an element, then any border or padding will be included.
 
 
+2. Add some global styles to _main.css_
 
+```
+/* GLOBAL STYLES*/
+
+/* remove default margin and set default font */
+body {
+    margin: 0; /* set top, right, bottom and left margins all to 0 */
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #555;
+}
+```
+
+Usually it is better to use **classes** rather than HTML elements or ids to style your content, but setting your **default font** using the `body` element is fine.
+
+Next, let's add some global class selectors that we can use more than once:
+
+```
+.container {
+    margin-top: 55px;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: center;
+}
+
+.text-center {
+    text-align: center;
+}
+```
+
+The `flex-container` class is what we will use to center much of our content using the [CSS Flexbox layout](https://css-tricks.com/snippets/css/a-guide-to-flexbox/).
