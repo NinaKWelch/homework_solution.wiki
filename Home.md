@@ -149,7 +149,7 @@ Because we are using HTML5, there is no need to add the `type` attribute.
 </main>
 ```
 
-This is our **hero** section. Notice that you can use more than one class per element:
+This is our **hero** section. Notice that you can use more than one class per element (we'll be adding the hero class to our styles next):
 
 ```
 <div class="hero flex-container">
@@ -169,9 +169,10 @@ It should look like this:
 
 1. Open _main.css_
 
-2. add styles
+2. Add these selectors, properties and values:
 
 ```
+/* HERO */
 .hero {
     background-color: #222426;
     color: #fff;
@@ -190,3 +191,5 @@ It should look like this:
     padding: 0 30px;
 }
 ```
+
+The `.hero > div` is called a [child combinator](https://www.w3schools.com/css/css_combinators.asp) and here, we are using it to apply styles to only those `div` elements that are direct descendants of the parent element (`div` with a class of `hero`). 
