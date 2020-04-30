@@ -195,10 +195,86 @@ The `.hero > div` is called a [child selector](https://www.w3schools.com/css/css
 
 The `.hero p` and `.hero div.text-center p` are both [descendant selectors](https://www.w3schools.com/css/css_combinators.asp).
 
-3. Save your document and refresh the browser window.
+3. Save your document and refresh the browser window
 
 The homepage should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588225276/web_2_jsmwpl.png)
 
 ***
+
+## Main Navigation
+
+1. Open _index.html_
+
+2. Add a header element and place the nav element inside. Give the `header` a class of `topbar` and the `nav` a class of `main-navigation` 
+
+```
+<body>
+  <header class="topbar">
+    <!-- Nav -->
+    <nav class="main-navigation">
+      <ul>
+        <li><a href="./pages/page2.html">Page 2</a></li>
+        <li><a href="http://www.google.com" target="_blank">Google</a></li>
+      </ul>
+    </nav>
+  </header>
+ //...
+</body>
+```
+
+The `target="_blank"` attribute instructs the browser to open the link in another tab. That is useful, if you don't want people to leave your page when they click on an external link.
+
+3. Open _main.css_ and add these selectors, properties and values for the `main-navigation` class:
+
+```
+/* MAIN NAVIGATION */
+.main-navigation ul {
+   list-style: none; /* removes bullet points */
+   display: flex;
+}
+
+.main-navigation ul li {
+    margin-right: 30px;
+}
+
+.main-navigation a {
+    color: rgb(85, 26, 139); 
+}
+
+.main-navigation a:hover,
+.main-navigation a:active {
+    opacity: 0.7; 
+}
+
+```
+
+We're using `display: flex;` to place the list items side by side - this property has to be set in the parent element (`nav`).
+
+Links have a default color, so you can change it be targeting the `a` element. The Link has four states (link, visited, hover and active) and they can be accesses with [pseudo classes](https://www.w3schools.com/css/css_pseudo_classes.asp). They will always have to be applied in that order for them to work properly.
+
+I have used [rgb color](https://www.w3schools.com/colors/colors_rgb.asp) for the link and then for the `hover` and `active` states, I've added `opacity`. This way the link text looks lighter in colour on a white background when you hover over or click on it. 
+
+If the background was dark, the text would look darker as opacity just adds transparency. 
+
+4. Next, add these selectors, properties and values for the `topbar` class:
+
+```
+/* HEADER */
+.topbar {
+  background-color: #fff;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  height: 55px;
+}
+
+.topbar a {
+    text-decoration: none; /* removes default underline */
+}
+```
+
+
+
