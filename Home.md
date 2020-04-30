@@ -10,17 +10,19 @@ Once you are ready to start coding, open the homework starter code in your code 
 
 ## Folder Structure
 
-It is important to keep your project organised, so it is easy to manage. When you open the project, your project should look like this:
+It is important to keep your projects organised, so having separate folders for your pages, images, css and javaScript files helps a lot. However, your _index.html_ (your homepage) should always be at the root folder.
+
+Root folder is the folder that contains all the folders and files for your project. I have called it _homework_.
+
+When you open the project in VSCode, your menu on the left should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/v1588217120/folders_f6renp.png)
-
-The _index.html_ (your homepage) should always be at the root folder. Root folder is the folder that contains all the folders and files for your project. I have called it _homework_. All the the pages can be inside another folder. Here we have the second page inside the _pages_ folder.
 
 You can open and close the folders by clicking on them.
 
 ### Create a new CSS folder
 
-- Click on the _index.html_ file in the menu to make sure you are at the root folder level (it should get highlighted in blue)
+- Click on the _index.html_ file to make sure you are at the root folder level (it should get highlighted in blue)
 
 - Click on the _New Folder_ icon (you can see it in the pic above), name the new folder **css** and hit enter to save
 
@@ -29,10 +31,7 @@ You can open and close the folders by clicking on them.
 When you save the file it will also open in you code editor. At this point your set up should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588218646/vscode_1_jykztc.png)
-
-
 ***
-
 # Now that everything is set up, let's add some styles!
 
 ## Resets and Globals
@@ -50,12 +49,11 @@ When you save the file it will also open in you code editor. At this point your 
 
 This is a standard reset for responsive layouts that change based on the screen size. 
 
-The `*` selector [selects all elements](https://www.w3schools.com/cssref/sel_all.asp), so here, every element on out HTML page will have a `box-sizing` property with a value of `border-box`. You can find more about box-sizing [here](https://www.w3schools.com/css/css3_box-sizing.asp).
+The `*` selector [selects all elements](https://www.w3schools.com/cssref/sel_all.asp), so here, every element on our HTML page will have a `box-sizing` property with a value of `border-box`. You can find more about box-sizing [here](https://www.w3schools.com/css/css3_box-sizing.asp).
 
 `::before` and `::after` are [pseudo-elements](https://www.w3schools.com/css/css_pseudo_elements.asp) and they need to be specified here, so that the `box-sizing` will apply to them as well.
 
 Using `border-box` gives us better control over our responsive layouts. If we set a `width` property for an element, then any border or padding will be included.
-
 
 2. Add some global styles to _main.css_
 
@@ -73,7 +71,9 @@ body {
 
 Usually it is better to use **classes** rather than HTML elements or ids to style your content, but setting your **default font** using the `body` element is fine.
 
-Next, let's add some global class selectors that we can use more than once:
+The [font-family property](https://www.w3schools.com/cssref/pr_font_font-family.asp) can include many fonts - if the browser does not support the first font, it tries the next font and so on. 
+
+3. Add some global class selectors that we can use more than once:
 
 ```
 .container {
@@ -92,7 +92,7 @@ Next, let's add some global class selectors that we can use more than once:
 
 The `flex-container` class is what we will use to center much of our content using the [CSS Flexbox layout](https://css-tricks.com/snippets/css/a-guide-to-flexbox/).
 
-3. Save your document. You can use shortcuts:
+4. Save your document. You can use shortcuts:
 
 - command + S on Mac
 - ctrl + S on Windows
@@ -132,7 +132,7 @@ Because we are using HTML5, there is no need to add the `type` attribute.
 </footer>
 ```
 
-5. Add a new `div` as the first child of the `main` element and place this code inside:
+5. Add a new `div` as the first child of the `main` element and rearrange the code like so:
 
 ```
 <main class="container">
@@ -207,7 +207,7 @@ The homepage should look like this:
 
 1. Open _index.html_
 
-2. Add a header element and place the nav element inside. Give the `header` a class of `topbar` and the `nav` a class of `main-navigation` 
+2. Add a `header` element and place the `nav` element inside. Give the header a class of `topbar` and the nav a class of `main-navigation` 
 
 ```
 <body>
@@ -247,18 +247,17 @@ The `target="_blank"` attribute instructs the browser to open the link in anothe
 .main-navigation a:active {
     opacity: 0.7; 
 }
-
 ```
 
-We're using `display: flex;` to place the list items side by side - this property has to be set in the parent element (`nav`).
+We're using `display: flex;` to place the navigation links side by side - this property has to be set in the parent element (`nav`).
 
 Links have a default colour, so you can change it by targeting the `a` element.
 
-The link element has four states (`a:link`, `a:visited`, `a:hover` and `a:active`) and they are called [pseudo classes](https://www.w3schools.com/css/css_pseudo_classes.asp). They will always have to be applied in that order for them to work properly.
+The link element has four states (`a:link`, `a:visited`, `a:hover` and `a:active`) and they are called [pseudo classes](https://www.w3schools.com/css/css_pseudo_classes.asp). They will always have to be applied in that order for them to work properly. However, you don't have to use them all.
 
-I have used [rgb color](https://www.w3schools.com/colors/colors_rgb.asp) for the link and then for the `hover` and `active` states, I've added `opacity` to make the link text looks lighter in colour on a white background.
+I have used [rgb value](https://www.w3schools.com/colors/colors_rgb.asp) for the link colour and then `opacity` to make the link text look lighter on a white background when you hover over or click on it.
 
-If the background was dark, the text would look darker as opacity just adds transparency. 
+On a dark background colour, the text would look darker as opacity just adds transparency. 
 
 4. Next, add these selectors, properties and values for the `topbar` class:
 
@@ -284,7 +283,7 @@ The homepage should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588227718/web_3_qitgd5.png)
 
-Now, the navigation will stay at the to fo the browser window even if you scroll down the page. This happens, because we have used the [fixed position property](https://www.w3schools.com/cssref/pr_class_position.asp) and then specified that the navigation should be fixed to the top.
+Now, the navigation will stay at the top of the browser window even if you scroll down the page. This happens, because we have used the [fixed position property](https://www.w3schools.com/cssref/pr_class_position.asp) and then specified that the navigation should be fixed to the top.
 
 The [z-index](https://www.w3schools.com/cssref/pr_pos_z-index.asp) can only be used with the `position` property and I've given it a very high value to make sure the navigation layer is always on top of any other content.
 
