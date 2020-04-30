@@ -47,3 +47,14 @@ When you save the file it will also open in you code editor. At this point your 
    box-sizing: border-box; 
 }
 ```
+
+This is a standard reset for responsive layouts that change based on the screen size. 
+
+The `*` selector [selects all elements](https://www.w3schools.com/cssref/sel_all.asp), so here, every element on out HTML page will have a `box-sizing` property with a value of `border-box`. You can find more about this property [here](https://www.w3schools.com/css/css3_box-sizing.asp).
+
+`::before` and `::after` are [pseudo-elements](https://www.w3schools.com/css/css_pseudo_elements.asp) and they need to be specified here, so that the `box-sizing` will apply to them as well.
+
+Using `border-box` gives us better control over our responsive layouts. If we set a `width` property for an element, then any border or padding will be included.
+
+
+
