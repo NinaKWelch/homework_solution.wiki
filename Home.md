@@ -252,9 +252,11 @@ The `target="_blank"` attribute instructs the browser to open the link in anothe
 
 We're using `display: flex;` to place the list items side by side - this property has to be set in the parent element (`nav`).
 
-Links have a default color, so you can change it be targeting the `a` element. The Link has four states (link, visited, hover and active) and they can be accesses with [pseudo classes](https://www.w3schools.com/css/css_pseudo_classes.asp). They will always have to be applied in that order for them to work properly.
+Links have a default colour, so you can change it by targeting the `a` element.
 
-I have used [rgb color](https://www.w3schools.com/colors/colors_rgb.asp) for the link and then for the `hover` and `active` states, I've added `opacity`. This way the link text looks lighter in colour on a white background when you hover over or click on it. 
+The link element has four states (`a:link`, `a:visited`, `a:hover` and `a:active`) and they are called [pseudo classes](https://www.w3schools.com/css/css_pseudo_classes.asp). They will always have to be applied in that order for them to work properly.
+
+I have used [rgb color](https://www.w3schools.com/colors/colors_rgb.asp) for the link and then for the `hover` and `active` states, I've added `opacity` to make the link text looks lighter in colour on a white background.
 
 If the background was dark, the text would look darker as opacity just adds transparency. 
 
@@ -275,6 +277,12 @@ If the background was dark, the text would look darker as opacity just adds tran
     text-decoration: none; /* removes default underline */
 }
 ```
+
+5. Save your document and refresh the browser window
+
+The homepage should look like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588227718/web_3_qitgd5.png)
 
 
 
