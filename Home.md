@@ -31,6 +31,8 @@ When you save the file it will also open in you code editor. At this point your 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588218646/vscode_1_jykztc.png)
 
 
+***
+
 # Now that everything is set up, let's add some styles!
 
 ## Resets and Globals
