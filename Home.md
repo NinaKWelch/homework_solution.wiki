@@ -2,13 +2,14 @@
 
 Before you start, check out the demo at at https://ninakwelch.github.io/homework_solution/.
 
-Take a minute to play around resizing the screen or use the Chrome Dev Tools to see how the layout looks on different screens. You can do this by clicking on the Device Toolbar icon on top left of the toolbar.
+Take a minute to play around resizing the screen or use the Chrome Dev Tools to see how the layout looks on different screens. You can do this by clicking on the **Device Toolbar** icon on top left of the toolbar.
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_600/v1588216200/devtools_1_aerupc.png)
 
-## Set Up
+Once you are ready to start coding, open the homework starter-code in your code editor (VSCode). The starter-code was sent to you via email on 28.04. The instructions how to set up are also in the email.
 
-1. Open the homework starter folder in your code editor (VSCode)
+## Folder Structure
 
-Start by checking out the demo at https://ninakwelch.github.io/homework_solution/
+It is important to keep your project organised. When you open the project, your files should be organised like this:
 
+![](https://res.cloudinary.com/ninaw/image/upload/v1588217120/folders_f6renp.png)
