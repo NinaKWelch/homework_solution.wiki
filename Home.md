@@ -91,3 +91,71 @@ Next, let's add some global class selectors that we can use more than once:
 ```
 
 The `flex-container` class is what we will use to center much of our content using the [CSS Flexbox layout](https://css-tricks.com/snippets/css/a-guide-to-flexbox/).
+
+3. Save your document. You can use shortcuts:
+
+- command + S on Mac
+- ctrl + S on Windows
+
+## Applying styles
+
+1. Open _index.html_ file
+
+2. Add a link to the stylesheet
+
+```
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>HTML Homework</title>
+  <!-- stylesheet -->
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+```
+
+Because we are using HTML5, there is no need to add the `type` attribute.
+
+3. Add `container` class to the `main` element
+
+```
+<main class="container">
+  //...
+</main>
+```
+
+4. Add `flex-container` class to the `footer` element
+
+```
+<footer class="flex-container">
+  //...
+</footer>
+```
+
+5. Add a new `div` as the first child of the `main` element and place this code inside:
+
+```
+<main class="container">
+  <div class="hero flex-container">
+    <div class="text-center">
+      <h1>Welcome to my first HTML page!</h1>
+       <p>
+          Lorem ipsum dolor sit amet consectetur, adipisicing elit. Veniam labore ullam hic doloremque est debitis
+          temporibus tenetur nisi quibusdam nesciunt quo, eligendi quos error libero minus quod. Autem, sunt unde.
+      </p>
+    </div>
+  </div><!-- end of hero -->
+  //...
+</main>
+```
+
+This is our **hero** section. Notice that you can use more than one class per element:
+
+```
+<div class="hero flex-container">
+```
+
+## Hero 
+
+1. Open _main.css_
+
