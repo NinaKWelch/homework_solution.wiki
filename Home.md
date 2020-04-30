@@ -155,7 +155,38 @@ This is our **hero** section. Notice that you can use more than one class per el
 <div class="hero flex-container">
 ```
 
+6. Save your document
+
+7. View the changes to the layout in your browser (you should have this set up - instructions were in the email)
+
+It should look like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588224218/web_1_homjtx.png)
+
+***
+
 ## Hero 
 
 1. Open _main.css_
 
+2. add styles
+
+```
+.hero {
+    background-color: #222426;
+    color: #fff;
+}
+
+.hero > div {
+    max-width: 560px;
+    padding: 100px 30px;
+}
+
+.hero p {
+    line-height: 1.5em;
+}
+
+.hero div.text-center p {
+    padding: 0 30px;
+}
+```
