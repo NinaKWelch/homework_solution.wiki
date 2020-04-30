@@ -284,5 +284,10 @@ The homepage should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588227718/web_3_qitgd5.png)
 
+Now, the navigation will stay at the to fo the browser window even if you scroll down the page. This happens, because we have used the [fixed position property](https://www.w3schools.com/cssref/pr_class_position.asp) and then specified that the navigation should be fixed to the top.
+
+The [z-index](https://www.w3schools.com/cssref/pr_pos_z-index.asp) can only be used with the `position` property and I've given it a very high value to make sure the navigation layer is always on top of any other content.
+
+The fixed position pops the `header` out of the normal flow of the document, so we have to make sure our main content has enough margin on top to be fully visible when the page loads.
 
 
