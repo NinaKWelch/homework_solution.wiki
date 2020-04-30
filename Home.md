@@ -33,7 +33,7 @@ When you save the file it will also open in you code editor. At this point your 
 
 ***
 
-## Now that everything is set up, let's add some styles!
+> Now that everything is set up, let's add some styles!
 
 ***
 
