@@ -28,7 +28,7 @@ You can open and close the folders by clicking on them.
 
 When you save the file it will also open in you code editor. At this point your set up should look like this:
 
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_400/v1588218224/vscode_1_uzgned.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588218224/vscode_1_uzgned.png)
 
 ### 
 
