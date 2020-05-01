@@ -1,4 +1,4 @@
-# Step by step guide to completing the module 2 homework
+# Step by step guide to completing Module 2 homework
 
 Before you start, check out the demo at at https://ninakwelch.github.io/homework_solution/.
 
@@ -6,7 +6,7 @@ Take a minute to play around resizing the screen or use the Chrome Dev Tools to 
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_600/v1588216200/devtools_1_aerupc.png)
 
-Once you are ready to start coding, open the homework starter code in your code editor (VSCode). The starter code was sent to you via email on 28.04. The instructions how to set up are also in the email.
+When you are ready to start coding, open the homework starter code in your code editor (VSCode). The starter code was sent to you via email on 28.04. The instructions how to set up are also in the email.
 
 ## Folder Structure
 
@@ -31,6 +31,7 @@ You can open and close the folders by clicking on them.
 When you save the file it will also open in you code editor. At this point your set up should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588218646/vscode_1_jykztc.png)
+
 ***
 # Now that everything is set up, let's add some styles!
 
@@ -47,19 +48,22 @@ When you save the file it will also open in you code editor. At this point your 
 }
 ```
 
-This is a standard reset for responsive layouts that change based on the screen size. 
+Anything between `/* here */` is a CSS comment and will be ignored when your pages are rendered. Commenting is a good way to mark the different sections in your CSS file so they are easy to find, when you want to make changes. 
+
+You can also comment out a section of your code, if you want to try something else, without deleting the code you have already written. 
+
+The reset we have just written is a standard reset for [responsive layouts](https://www.w3schools.com/html/html_responsive.asp) that will change depending on the viewers screen size. 
 
 The `*` selector [selects all elements](https://www.w3schools.com/cssref/sel_all.asp), so here, every element on our HTML page will have a `box-sizing` property with a value of `border-box`. You can find more about box-sizing [here](https://www.w3schools.com/css/css3_box-sizing.asp).
 
 `::before` and `::after` are [pseudo-elements](https://www.w3schools.com/css/css_pseudo_elements.asp) and they need to be specified here, so that the `box-sizing` will apply to them as well.
 
-Using `border-box` gives us better control over our responsive layouts. If we set a `width` property for an element, then any border or padding will be included.
+Using `border-box` gives us better control over our responsive layouts. If we set a `width` property for an element, then any border or padding will not make the element wider. 
 
 2. Add some global styles to _main.css_
 
 ```
-/* GLOBAL STYLES*/
-
+/* GLOBAL STYLES */
 /* remove default margin and set default font */
 body {
     margin: 0; /* set top, right, bottom and left margins all to 0 */
@@ -69,11 +73,13 @@ body {
 }
 ```
 
-Usually it is better to use **classes** rather than HTML elements or ids to style your content, but setting your **default font** using the `body` element is fine.
+Usually it is better to use **classes** rather than HTML elements or ids to style your content, but setting your **default font** using the `body` element is a standard practice.
 
 The [font-family property](https://www.w3schools.com/cssref/pr_font_font-family.asp) can include many fonts - if the browser does not support the first font, it tries the next font and so on. 
 
-3. Add some global class selectors that we can use more than once:
+`serif` and `sans-serif` are supported by all, so one of then should always be your final fallback.
+
+3. Next, add some global class selectors that we can use more than once
 
 ```
 .container {
@@ -90,18 +96,15 @@ The [font-family property](https://www.w3schools.com/cssref/pr_font_font-family.
 }
 ```
 
-The `flex-container` class is what we will use to center much of our content using the [CSS Flexbox layout](https://css-tricks.com/snippets/css/a-guide-to-flexbox/).
+The `flex-container` class is what we will use to center much of our content. `display: flex;` and `justify-content: center;` are properties of the [Flexbox layout](https://css-tricks.com/snippets/css/a-guide-to-flexbox/). 
 
-4. Save your document. You can use shortcuts:
-
-- command + S on Mac
-- ctrl + S on Windows
+4. Save your document. The shortcut for Mac is **command + S** and for Windows **ctrl + S**
 
 ## Applying styles
 
 1. Open _index.html_ file
 
-2. Add a link to the stylesheet
+2. Add a link to the stylesheet in your `head` section of the document
 
 ```
 <head>
@@ -114,7 +117,7 @@ The `flex-container` class is what we will use to center much of our content usi
 </head>
 ```
 
-Because we are using HTML5, there is no need to add the `type` attribute.
+Because we are using HTML5, there is no need to add the `type="text/css"` attribute.
 
 3. Add `container` class to the `main` element
 
@@ -132,7 +135,7 @@ Because we are using HTML5, there is no need to add the `type` attribute.
 </footer>
 ```
 
-5. Add a new `div` as the first child of the `main` element and rearrange the code like so:
+5. Add a new `div` as the first child of the `main` element with classes of `hero` and `flex-container` and rearrange the code like so:
 
 ```
 <main class="container">
@@ -159,7 +162,7 @@ This is our **hero** section. Notice that you can use more than one class per el
 
 7. View the changes to the layout in your browser (you should have this set up - instructions were in the email)
 
-The homepage should look like this:
+Your homepage should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588224218/web_1_homjtx.png)
 ***
@@ -168,7 +171,7 @@ The homepage should look like this:
 
 1. Open _main.css_
 
-2. Add these selectors, properties and values:
+2. Add these CSS selectors, properties and values:
 
 ```
 /* HERO */
@@ -191,23 +194,27 @@ The homepage should look like this:
 }
 ```
 
-The `.hero > div` is called a [child selector](https://www.w3schools.com/css/css_combinators.asp) and here, we are using it to apply styles to only those `div` elements that are direct descendants of the parent element (`div` with a class of `hero`). 
+The `.hero > div` is called a [child selector](https://www.w3schools.com/css/css_combinators.asp) and here, we are using it to apply styles to only those `div` elements that are the direct descendants of the parent element with a class of `hero`. 
 
 The `.hero p` and `.hero div.text-center p` are both [descendant selectors](https://www.w3schools.com/css/css_combinators.asp).
 
+- `.hero p` will apply to all `p` child elements inside a parent element with a class of `hero`
+- `.hero div.text-center p` selector is very specific. It will apply to any `p` child element that is found inside a parent `div` with a class of `text-center` which in turn is a child element of a parent with a class of `hero`
+
 3. Save your document and refresh the browser window
 
-The homepage should look like this:
+Your homepage should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588225276/web_2_jsmwpl.png)
-
 ***
 
 ## Main Navigation
 
 1. Open _index.html_
 
-2. Add a `header` element and place the `nav` element inside. Give the header a class of `topbar` and the nav a class of `main-navigation` 
+2. Add a `header` element with a class of `topbar`
+
+3. Move the `nav` element inside the `header` tags and give it a class of `main-navigation` 
 
 ```
 <body>
@@ -226,7 +233,9 @@ The homepage should look like this:
 
 The `target="_blank"` attribute instructs the browser to open the link in another tab. That is useful, if you don't want people to leave your page when they click on an external link.
 
-3. Open _main.css_ and add these selectors, properties and values for the `main-navigation` class:
+4. Open _main.css_ 
+
+5. Add these css selectors, properties and values 
 
 ```
 /* MAIN NAVIGATION */
@@ -240,7 +249,7 @@ The `target="_blank"` attribute instructs the browser to open the link in anothe
 }
 
 .main-navigation a {
-    color: rgb(85, 26, 139); 
+    color: rgb(85, 26, 139); /* same as #551A8B */
 }
 
 .main-navigation a:hover,
@@ -259,7 +268,7 @@ I have used [rgb value](https://www.w3schools.com/colors/colors_rgb.asp) for the
 
 On a dark background colour, the text would look darker as opacity just adds transparency. 
 
-4. Next, add these selectors, properties and values for the `topbar` class:
+4. Next, add these css selectors, properties and values
 
 ```
 /* HEADER */
@@ -279,7 +288,7 @@ On a dark background colour, the text would look darker as opacity just adds tra
 
 5. Save your document and refresh the browser window
 
-The homepage should look like this:
+Your homepage should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588227718/web_3_qitgd5.png)
 
@@ -288,5 +297,6 @@ Now, the navigation will stay at the top of the browser window even if you scrol
 The [z-index](https://www.w3schools.com/cssref/pr_pos_z-index.asp) can only be used with the `position` property and I've given it a very high value to make sure the navigation layer is always on top of any other content.
 
 The fixed position pops the `header` out of the normal flow of the document, so we have to make sure our main content has enough margin on top to be fully visible when the page loads.
+***
 
 
