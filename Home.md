@@ -457,7 +457,7 @@ Here, I have used the `footer` as part of the selector. Alternatively, I could h
 
 For the `span` element, adding a class is sensible, as you may have other `span` tags in your footer paragraph, so without the `heart` class, the style would apply to all `span` tags inside the `footer` element.
 
-For the `font-size` I have used `em` units. Ems are [Relative length units](https://www.w3schools.com/cssref/css_units.asp) just like percentages. HAs our default `font-size` is set to `16px`, 0.85em = 16px x 0.85, which is 13.6px.
+For the `font-size` I have used `em` units. Ems are [Relative length units](https://www.w3schools.com/cssref/css_units.asp) just like percentages. As our default `font-size` is set to `16px`, 0.85em = 16px x 0.85, which is 13.6px.
 
 Using a fixed unit for your default font-size (16px) and relative units for the rest is handy, if you ever want to change the default font-size, all the other swill change in same proportion. One change to change them all!
 
