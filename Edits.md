@@ -10,7 +10,7 @@
 
 4. Remove the `width` attributes form `img` tags
 
-5. Change the `alt` attribute for the images so that it better describes what is in the picture
+5. Change the `alt` attribute for the images so that it [better describes what is in the picture](https://www.w3schools.com/tags/att_img_alt.asp)
 
 ```
 <section id="gallery" class="flex-container image-gallery">
