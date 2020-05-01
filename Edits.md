@@ -39,3 +39,6 @@ Why are ids used?
 One way would be to use the id for navigating your page. Let's say your page has tons of content. You could add a link like `<a href="#gallery">Go to Gallery</a>` to your code. When this link is clicked, the page would scroll to the gallery section.
 
 Also, if you had hundreds of images in your gallery, adding the code manually would be a pain. Instead, you would use JavaScript to create the content dynamically. In this case the id can be used to find the section, where the images should be added.
+
+6. Save the 
+Go to _main.css_
