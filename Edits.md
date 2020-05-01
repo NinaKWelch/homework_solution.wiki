@@ -6,7 +6,7 @@
 
 2. Replace the `div` element around images with `section` tag
 
-3. Give the `section` element an `id` of `gallery` and class of `flex-container image-gallery`
+3. Give the `section` element an `id` of `gallery` with classes of `flex-container` and `image-gallery`
 
 4. Remove the `width` attributes form `img` tags
 
