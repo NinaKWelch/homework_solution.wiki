@@ -77,7 +77,7 @@ Usually it is better to use **classes** rather than HTML elements or ids to styl
 
 The [font-family property](https://www.w3schools.com/cssref/pr_font_font-family.asp) can include many fonts - if the browser does not support the first font, it tries the next font and so on. 
 
-`serif` and `sans-serif` are supported by all, so one of then should always be your final fallback.
+`serif` and `sans-serif` are supported by all, so one of them should always be your final fallback.
 
 3. Next, add some global class selectors that we can use more than once
 
