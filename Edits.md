@@ -27,7 +27,7 @@
 - `div` is a [block-level element](https://www.w3schools.com/html/html_blocks.asp) that is often used to style blocks of content
 - `span` is an inline element that you can use to style parts of a text
 
-
+***
 ### IDs
 
 I've added the `id="gallery"` just for demonstrative purposes. Usually it is better not to use ids for styling because of their place in the [CSS specificity hierarchy](https://www.w3schools.com/css/css_specificity.asp).
