@@ -52,7 +52,7 @@ Anything between `/* here */` is a CSS comment and will be ignored when your pag
 
 You can also comment out a section of your code, if you want to try something else, without deleting the code you have already written. 
 
-The reset we have just written is a standard reset for [responsive layouts](https://www.w3schools.com/html/html_responsive.asp) that will change depending on the viewers screen size. 
+The reset we have just written is a standard reset for [responsive layouts](https://www.w3schools.com/html/html_responsive.asp). Responsive layouts are fluid, they will change depending on the screen size. 
 
 The `*` selector [selects all elements](https://www.w3schools.com/cssref/sel_all.asp), so here, every element on our HTML page will have a `box-sizing` property with a value of `border-box`. You can find more about box-sizing [here](https://www.w3schools.com/css/css3_box-sizing.asp).
 
