@@ -60,7 +60,7 @@ If you view the changes, you will see that the images are huge and they break th
 }
 ```
 
-Because our `section` element also has two classes - `flex-container` and `image-gallery`, we do not need to write the same properties twice. By combining the two classes we are writing [DRY CSS](https://teamtreehouse.com/library/dry-css) like pros!
+Because our `section` element has two classes - `flex-container` and `image-gallery`, we do not need to write the same properties twice. By combining the two classes we are writing [DRY CSS](https://teamtreehouse.com/library/dry-css) like pros!
 
 Also, we are so on trend, as our approach to design is [mobile first](https://teamtreehouse.com/library/using-a-mobile-first-approach) - start with the mobile layout and then use [media queries](https://www.w3schools.com/css/css_rwd_mediaqueries.asp) to change the layout for larger screens.
 
@@ -111,6 +111,9 @@ If you look at the [design wireframe](https://blog.teamtreehouse.com/learn-to-wi
 
 With Flexbox, we can [switch the order of the child elements](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) as we have done here.
 
+11. Save your document
+
+Your homepage should look like this on larger screens
 
 
 
