@@ -459,7 +459,7 @@ For the `span` element, adding a class is sensible, as you may have other `span`
 
 For the `font-size` I have used `em` units. Ems are [Relative length units](https://www.w3schools.com/cssref/css_units.asp) just like percentages. As our default `font-size` is set to `16px`, 0.85em = 16px x 0.85, which is 13.6px.
 
-Using a fixed unit for your default font-size (16px) and relative units for the rest is handy, if you ever want to change the default font-size, all the other swill change in same proportion. One change to change them all!
+Using a fixed unit for your default font-size and relative units for the rest is handy, if you ever want to change the default font-size, all the others will change in the same proportion. One change to change them all!
 
 6. Save your document
 
