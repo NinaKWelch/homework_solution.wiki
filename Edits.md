@@ -93,7 +93,24 @@ Let's do that now!
 }
 ```
 
-On mobile screens our images are stacked and as wide as the screen. When the screen width is 700px or larger, the new properties will be applied. 
+On **mobile screens**, our images are as wide as the screen and stacked on top of each other. 
 
-Here is also good to point out that [CSS styles are cascading](https://teamtreehouse.com/library/the-cascade-importance). You can use this to your advantage by writing default styles and then modifying them further down the line.
+Because the image width property value is in **percentages**, the width of the image will adjust to the size of the screen and can never be wider that the screen (as 100% is equal to the width of the container). However, the container can also be the parent element. 
+
+For example, if we have a parent `div` with a width property of 50% and then a child `div` with a width property of 50%, the child will be half of the width of the parent.
+
+On **larger screens** each of our images is 25% wide in relation to the screen width. In addition we have a right margin of 3% (also in percentages to keep things in proportion) to separate the images form each other. 
+
+Here is good to point out that [CSS styles are cascading](https://teamtreehouse.com/library/the-cascade-importance). You can use this to your advantage by writing default styles and then modifying them further down the line.
+
+In this case I have set a default right margin to all images, but right after it, I have removed the margin from the last image with style with `.image-gallery img:nth-of-type(2) { margin-right: 0;}`. Why? Because if there is a right margin in the last image, the alignment will be slightly off.
+
+But why is the second image (`img:nth-of-type(2)`) the last image?
+
+If you look at the [design wireframe](https://blog.teamtreehouse.com/learn-to-wireframe), you will see that the image of a cow should be in the center. However, if you look at the code, the cow is the last image.
+
+With Flexbox, we can [switch the order of the child elements](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) as we have done here.
+
+
+
 
