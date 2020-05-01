@@ -40,5 +40,10 @@ One way would be to use the id for navigating your page. Let's say your page has
 
 Also, if you had hundreds of images in your gallery, adding the code manually would be a pain. Instead, you would use JavaScript to create the content dynamically. In this case the id can be used to find the section, where the images should be added.
 
-6. Save the 
-Go to _main.css_
+6. Save your document
+
+If you view the changes, you will see that the images are huge and they break the layout. This is because we have removed the `width` attribute and now the images are displayed in their original size.
+
+7. Go to _main.css_
+
+8. 
