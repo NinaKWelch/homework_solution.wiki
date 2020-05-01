@@ -113,7 +113,7 @@ With Flexbox, we can [switch the order of the child elements](https://css-tricks
 
 11. Save your document
 
-Your homepage should look like this on larger screens
+Your image gallery should look like this on larger screens
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588317611/web_4_imqz5y.png)
 
