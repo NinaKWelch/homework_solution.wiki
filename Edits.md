@@ -116,4 +116,49 @@ With Flexbox, we can [switch the order of the child elements](https://css-tricks
 Your image gallery should look like this on larger screens
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588317611/web_4_imqz5y.png)
+***
 
+## Footer
+
+Last, but not least, let's jazz up the footer!
+
+1. Go to _index.html_
+
+2. Wrap the heart symbol inside a `span` element with a class of 'heart'
+
+```
+<p>Made with <span class="heart">&hearts;</span> by Code First Girls &copy; 2019</p>
+```
+
+You can include [unicode symbols](https://www.w3schools.com/charsets/ref_utf_symbols.asp) in your text and style them like you would style your text. If you like [emojis](https://www.w3schools.com/charsets/ref_emoji.asp), you can add them the same way, but with emojis, styling only applies to sizing.
+
+3. Save the document
+
+4. Go to _main.css_
+
+5. Add these css selectors, properties and classes
+
+```
+/* FOOTER */
+footer.flex-container {
+    background-color: black;
+    padding: 50px 0;
+    color: white;
+    font-size: 0.85em;
+}
+
+footer p span.heart {
+    font-size: 1.7em;
+    color: red;
+}
+``
+
+Here, I have used the footer as part of the selector. Alternatively, I could have created another class and used that instead. 
+
+For the `span` element, adding a class is sensible, as you may add other span tags to your footer paragraph, so without the `heart` class, the style would apply to all span tags inside the footer element.
+
+11. Save your document
+
+Your footer should look like this
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588319128/web_5_jhpm4k.png)
