@@ -96,19 +96,19 @@ Let's do that now!
 
 On **mobile screens**, our images are as wide as the screen and stacked on top of each other. 
 
-Because the image width property value is in **percentages**, the width of the image will adjust to the size of the screen and can never be wider that the screen (as 100% is equal to the width of the container). However, the container can also be the parent element. 
+Because the image width property value is in **percentages**, the width of the image will adjust to the size of the screen and can never be wider that the screen (100% is equal to the width of the container). However, the container can also be the parent element. 
 
 For example, if we have a parent `div` with a width property of 50% and then a child `div` with a width property of 50%, the child will be half of the width of the parent.
 
-On **larger screens** each of our images is 25% wide in relation to the screen width. In addition we have a right margin of 3% (also in percentages to keep things in proportion) to separate the images form each other. 
+On **larger screens** each of our images have a width of 25% in relation to the screen width. In addition we have a right margin of 3% to separate the images form each other. Because I have used percentages for the margin, it will change in the same proportion as the images.
 
 Here is good to point out that [CSS styles are cascading](https://teamtreehouse.com/library/the-cascade-importance). You can use this to your advantage by writing default styles and then modifying them further down the line.
 
-In this case I have set a default right margin to all images, but right after it, I have removed the margin from the last image with style with `.image-gallery img:nth-of-type(2) { margin-right: 0;}`. Why? Because if there is a right margin in the last image, the alignment will be slightly off.
+In this case, I have set a default right margin to all images, but right after it, I have removed the margin from the last image: `.image-gallery img:nth-of-type(2) { margin-right: 0; }`. Why? Because if there is a right margin for the last image, the alignment will be slightly off.
 
 But why is the second image (`img:nth-of-type(2)`) the last image?
 
-If you look at the [design wireframe](https://blog.teamtreehouse.com/learn-to-wireframe), you will see that the image of a cow should be in the center. However, if you look at the code, the cow is the last image.
+If you look at the [design wireframe](https://blog.teamtreehouse.com/learn-to-wireframe) for the homework, you will see that the image of a cow should be in the center. However, if you look at the code, the cow is the last image.
 
 With Flexbox, we can [switch the order of the child elements](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) as we have done here.
 
@@ -131,7 +131,7 @@ Last, but not least, let's jazz up the footer!
 <p>Made with <span class="heart">&hearts;</span> by Code First Girls &copy; 2019</p>
 ```
 
-You can include [unicode symbols](https://www.w3schools.com/charsets/ref_utf_symbols.asp) in your text and style them like you would style your text. If you like [emojis](https://www.w3schools.com/charsets/ref_emoji.asp), you can add them the same way, but with emojis, styling only applies to sizing.
+You can include [unicode symbols](https://www.w3schools.com/charsets/ref_utf_symbols.asp) in your text and style them like you would style your text. If you like [emojis](https://www.w3schools.com/charsets/ref_emoji.asp), you can add them the same way, but with emojis, you can only change the size.
 
 3. Save the document
 
@@ -154,11 +154,11 @@ footer p span.heart {
 }
 ```
 
-Here, I have used the footer as part of the selector. Alternatively, I could have created another class and used that instead. 
+Here, I have used the `footer` as part of the selector. Alternatively, I could have created another class and used that instead. 
 
-For the `span` element, adding a class is sensible, as you may add other span tags to your footer paragraph, so without the `heart` class, the style would apply to all span tags inside the footer element.
+For the `span` element, adding a class is sensible, as you may have other `span` tags in your footer paragraph, so without the `heart` class, the style would apply to all `span` tags inside the `footer` element.
 
-11. Save your document
+6. Save your document
 
 Your footer should look like this
 
