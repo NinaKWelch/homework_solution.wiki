@@ -22,7 +22,7 @@
 
 `section` is a [semantic element](https://www.w3schools.com/html/html5_semantic_elements.asp), just like `header`, `main`, `footer` and `img`. All these give the browser and search engines a better idea about the content of your page. 
 
-`div` and `span` are non-semantic, but still very useful for layout purposes.
+`div` and `span` are non-semantic, but still very useful for layout purposes:
 
 - `div` is a [block-level element](https://www.w3schools.com/html/html_blocks.asp) that is often used to style blocks of content
 - `span` is an inline element that you can use to style parts of a text
@@ -30,13 +30,13 @@
 
 ### IDs
 
-I've added the `id="gallery"` just for demonstrative purposes. Usually it is better not to use ids for styling because their place in the [CSS specificity hierarchy](https://www.w3schools.com/css/css_specificity.asp).
+I've added the `id="gallery"` just for demonstrative purposes. Usually it is better not to use ids for styling because of their place in the [CSS specificity hierarchy](https://www.w3schools.com/css/css_specificity.asp).
 
-Their use is also limited, because the **same** id can only be used **once** in a document, whilst same class names can be used many times over.
+The use of ids is also limited - the **same** id can only be used **once** in a document, whilst same class names can be used many times over.
 
 Why are ids used?
 
-One way would be to use the id for navigating your page. Let's say your page has tons of content. You could add a link like `<a href="#gallery">Go to Gallery</a>` to your code. When this link is clicked, the page would scroll to the gallery section.
+One way would be to use the id for navigating your page. Let's say your page has tons of content. You could add a link like `<a href="#gallery">Go to Gallery</a>` to your code. When this link is clicked, the page will scroll to the gallery section.
 
 Also, if you had hundreds of images in your gallery, adding the code manually would be a pain. Instead, you would use JavaScript to create the content dynamically. In this case the id can be used to find the section, where the images should be added.
 
@@ -46,4 +46,54 @@ If you view the changes, you will see that the images are huge and they break th
 
 7. Go to _main.css_
 
-8. 
+8. Add these css selectors, properties and classes
+
+```
+/* IMAGE GALLERY */
+.image-gallery {
+    flex-wrap: wrap; 
+    align-items: center; 
+}
+
+.image-gallery img {
+    width: 100%;   
+}
+```
+
+Because our `section` element also has two classes - `flex-container` and `image-gallery`, we do not need to write the same properties twice. By combining the two classes we are writing [DRY CSS](https://teamtreehouse.com/library/dry-css) like pros!
+
+Also, we are so on trend, as our approach to design is [mobile first](https://teamtreehouse.com/library/using-a-mobile-first-approach) - start with the mobile layout and then use [media queries](https://www.w3schools.com/css/css_rwd_mediaqueries.asp) to change the layout for larger screens.
+
+Let's do that now!
+
+9. Add a media query for with a breakpoint of 700px 
+
+10. Use css selectors, properties and values to change the layout for larger screens
+
+```
+/* larger screens */
+@media only screen and (min-width: 700px) {
+    .image-gallery {
+        margin: 70px 0;
+    }
+
+    .image-gallery img {
+        width: 25%; 
+        margin-right: 3%; 
+    }
+
+    .image-gallery img:nth-of-type(2) {
+        order: 2; 
+        margin-right: 0; 
+    }
+
+    .image-gallery img:nth-of-type(3) {
+        order: 1; 
+    }
+}
+```
+
+On mobile screens our images are stacked and as wide as the screen. When the screen width is 700px or larger, the new properties will be applied. 
+
+Here is also good to point out that [CSS styles are cascading](https://teamtreehouse.com/library/the-cascade-importance). You can use this to your advantage by writing default styles and then modifying them further down the line.
+
