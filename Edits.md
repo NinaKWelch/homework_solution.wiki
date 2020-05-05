@@ -111,7 +111,7 @@ The image of a whale shark should now be in the background and if you narrow you
 
 You can read more about responsive images and backgrounds [here](https://www.w3schools.com/css/css_rwd_images.asp).
 
-The `linear-gradient` value of `background-image` property adds a scrim over the image so the text becomes more visible. There is no transition form one colour to another because the same colour is used at both ends. More about this property [here](https://www.w3schools.com/css/css3_gradients.asp).
+The `linear-gradient` value of `background-image` property adds a scrim over the image so the text becomes more visible. There is no transition from one colour to another though, because the same colour is used at both ends. More about this property [here](https://www.w3schools.com/css/css3_gradients.asp).
 
 ## Video
 
