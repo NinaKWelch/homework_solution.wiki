@@ -468,10 +468,10 @@ Your footer should look like this
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588319128/web_5_jhpm4k.png)
 ***
 
-### Congratulations, you have completed the homework for the homepage.
+### Congratulations, you have completed the homework for the homepage!
 ***
 
-# Let's add some styles to Page 2!
+# Let's do Page 2!
 
 1. Copy the `footer` code from _index.html_ and use it to replace the `footer` on _page2.html_
 
