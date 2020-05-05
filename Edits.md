@@ -45,7 +45,7 @@ You will notice that nothing has changed! This is because we haven't linked the 
 </head>
 ```
 
-Noticed that the link is different than in _index.html_. There is an additional period mark at the start. This has to do with our folder structure:
+Noticed that the `href` attribute is a little different than in _index.html_. There is an additional period mark at the start. This has to do with our folder structure:
 
 - When the link starts with one period mark (`./`), it means that the file you are linking to is at the same folder that the document you are linking it from. For example, the path form _index.html_ to _main.css_ is **index.html > _css_ folder > main.css** because _index.html_ file and _css_ folder are both in the root folder
 
