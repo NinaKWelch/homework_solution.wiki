@@ -85,11 +85,29 @@ Your page 2 should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588662010/web_6_f1qbpi.png)
 
-6. Go to main.css and add the hero-image 
+6. Open main.css
 
-![]()
+7. Add a `hero-image` class selector with properties and values:
 
-![]()
+```
+/* HERO */
+.hero-image {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/pic1.jpeg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+```
+
+4. Save your document
+
+5. View the changes to the page 2 layout in your browser
+
+The image of a whale shark should now be in the background and if you narrow your browser window, the image should adjust without any changes to the height of the hero element.
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588662720/web_7_pg8yfr.png)
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_525/v1588662706/mobile_1_wgxder.png)
 
 ![]()
 
