@@ -129,15 +129,54 @@ You can read more about responsive images and backgrounds [here](https://www.w3s
 </section>
 ```
 
+The [figure](https://www.w3schools.com/tags/tag_figure.asp) is semantic HTML tag and specifies self-contained content, like photos and videos.
+
 4. Save your document
 
 5. Open _main.css_
 
-6. Add these selector with properties and values:
+6. Add these CSS selectors, properties and values:
+
+```
+/* MEDIA GALLERY */
+.media-gallery {
+    margin: 50px 0;
+}
+
+.media-gallery figure {
+    flex: none;
+}
+
+.media-gallery video {
+    width: 320px; 
+    height: 180px;
+}
+```
+
+This is another way to build a gallery, but with **fixed** width and height for media elements. Because we are using [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) for layout, we must prevent the flex sizing of child elements with `flex: none;`.
+
+To make the video larger on tablet and larger screens, we can use media queries. Just remember to keep the right ratio.
+
+```
+/* LARGER SCREENS */
+@media only screen and (min-width: 700px) {
+  .media-gallery video {
+     width: 480px;
+     height: 270px;
+  }
+}
+```
+
+7. Save your document
+
+8. View the changes to the page 2 layout in your browser
+
+Your page 2 should look like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_500/v1588665640/web_8_igk60i.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_375/v1588665894/mobile_2_foxqla.png)
+***
 
 
-
-![]()
 
 ![]()
 
