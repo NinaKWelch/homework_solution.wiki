@@ -81,7 +81,7 @@ Now the changes should have taken place and your header and footer have the styl
 
 5. View the changes to the page 2 layout in your browser
 
-The Page 2 of your website should now look like this:
+Your page 2 should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588662010/web_6_f1qbpi.png)
 
