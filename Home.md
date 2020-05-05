@@ -719,6 +719,5 @@ Your table on page 2 should look like this:
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588668570/web_9_vic9aj.png)
 ***
 
-# That's it! Your homework is complete.
-
-### Some extras coming soon...
+### That's it! Your homework is complete. Some extras coming soon...
+***
