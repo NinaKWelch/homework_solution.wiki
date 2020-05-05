@@ -85,6 +85,8 @@ Your page 2 should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588662010/web_6_f1qbpi.png)
 
+6. Go to main.css and add the hero-image 
+
 ![]()
 
 ![]()
