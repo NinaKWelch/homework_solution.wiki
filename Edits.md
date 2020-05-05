@@ -37,10 +37,10 @@ You will notice that nothing has changed! This is because we haven't linked the 
 </head>
 ```
 
-Noticed that the link is different than in _index.html_. There is an additional period mark at the start. This has to do with our folder structure.
+Noticed that the link is different than in _index.html_. There is an additional period mark at the start. This has to do with our folder structure:
 
-- If the link starts with one period mark (`./`) means that the file you are linking to is at the same folder that the document you are linking it from. For example, the path form _index.html_ to _main.css_ is **index.html > _css_ folder > main.css ** because _index.html_ and _css_ are both in the root folder,
+- When the link starts with one period mark (`./`), it means that the file you are linking to is at the same folder that the document you are linking it from. For example, the path form _index.html_ to _main.css_ is **index.html > _css_ folder > main.css** because _index.html_ and _css_ are both in the root folder,
 
-- if the link starts with two period marks (`../`) means that the file you are linking to is in a different folder and you have to go back one folder to establish a link. For example, the path form _page2.html_ to _index.html_ is **page2.html > _pages_ folder > _css_ folder > main.css** because _page2.html_ is in the _pages_ folder
+- When the link starts with two period marks (`../`), it means that the file you are linking to is in a different folder and you have to go back one folder to establish a link. For example, the path form _page2.html_ to _index.html_ is **page2.html > _pages_ folder > _css_ folder > main.css** because _page2.html_ is in the _pages_ folder
  
 6. 
