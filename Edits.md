@@ -2,7 +2,7 @@
 
 # Page 2
 
-1. Copy the footer code from _index.html_ and use it to replace the footer on _page2.html_
+1. Copy the `footer` code from _index.html_ and use it to replace the `footer` on _page2.html_
 
 2. Add the `container` class to your `main` element on _page2.html_
 
