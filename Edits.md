@@ -109,6 +109,33 @@ The image of a whale shark should now be in the background and if you narrow you
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_500/v1588662720/web_7_pg8yfr.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_375/v1588662706/mobile_1_wgxder.png)
 ***
 
+You can read more about responsive images and backgrounds [here](https://www.w3schools.com/css/css_rwd_images.asp).
+
+## Video
+
+1. Remove the `width` and `height` attributes form the `video` element on _page2.html_
+
+2. Wrap the `video` element inside a `figure` element
+
+3. Wrap the `figure` element inside a `section` element with an `id` of `media` and classes of `flex-container` and `media-gallery`
+
+```
+<section id="media" class="flex-container media-gallery">
+  <figure>
+     <video controls>
+       <source src="../video/movie.mp4" type="video/mp4">
+     </video>
+  </figure>
+</section>
+```
+
+4. Save your document
+
+5. Open _main.css_
+
+6. Add these selector with properties and values:
+
+
 
 ![]()
 
