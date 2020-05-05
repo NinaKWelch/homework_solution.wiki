@@ -233,7 +233,7 @@ Your video on page 2 should look like this:
 }
 ```
 
-Because we are adding borders to around the table and around the cells, we need to use the `border-collapse` property with a value of `collapse` to remove the double borders.
+Because we are adding borders around the table and around the cells, we need to use the `border-collapse` property with a value of `collapse` to remove the double borders.
 
 The `.table-alternate-row tbody tr:nth-of-type(odd)` descendant selector selects every **odd numbered** (1, 3, 5...) `tr` element that is a **descendant** of `tbody` element that has a **parent** element with a class of `table-alternate-row`.
 
