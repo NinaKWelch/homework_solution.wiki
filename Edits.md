@@ -111,6 +111,8 @@ The image of a whale shark should now be in the background and if you narrow you
 
 You can read more about responsive images and backgrounds [here](https://www.w3schools.com/css/css_rwd_images.asp).
 
+The `linear-gradient` value of `background-image` property adds a scrim over the image so the text becomes more visible. There is no transition form one colour to another because the same colour is used at both ends. More about this property [here](https://www.w3schools.com/css/css3_gradients.asp).
+
 ## Video
 
 1. Remove the `width` and `height` attributes form the `video` element on _page2.html_
@@ -126,7 +128,7 @@ You can read more about responsive images and backgrounds [here](https://www.w3s
        <source src="../video/movie.mp4" type="video/mp4">
      </video>
   </figure>
-</section>
+</section><!-- end of media -->
 ```
 
 The [figure](https://www.w3schools.com/tags/tag_figure.asp) is semantic HTML tag and specifies self-contained content, like photos and videos.
@@ -171,14 +173,80 @@ To make the video larger on tablet and larger screens, we can use media queries.
 
 8. View the changes to the page 2 layout in your browser
 
-Your page 2 should look like this:
+Your video on page 2 should look like this:
 
 ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_500/v1588665640/web_8_igk60i.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_375/v1588665894/mobile_2_foxqla.png)
 ***
 
+## Table
 
+1. Add a class of `table-alternate-row` to the `table` element on _page2.html_
 
-![]()
+2. Replace the `div` that wraps the `table` element with a `section` element and give it an `id` of `poll` and class of classes of `flex-container`
+
+3. Add a class of `text-center` to the `thead` element
+
+```
+<section id="poll" class="flex-container">
+  <table class="table-alternate-row">
+    <thead class="text-center">
+       //...
+    </thead>
+    <tbody>
+      //...
+    </tbody>
+  </table>
+</section><!-- end of poll -->
+```
+
+4. Save your document
+
+5. Open _main.css_
+
+6. Add these CSS selectors, properties and values:
+
+```
+/* TABLE */
+.table-alternate-row {
+    margin-bottom: 50px; 
+}
+
+.table-alternate-row,
+.table-alternate-row td {
+    border: 1px solid gray;
+    border-collapse: collapse;
+}
+
+.table-alternate-row td,
+.table-alternate-row th {
+    font-size: 0.8em;
+    padding: 0.5em 1em;
+}
+
+.table-alternate-row th {
+    color: black;  
+}
+
+.table-alternate-row tbody tr:nth-of-type(odd) {
+    background-color: #444; 
+    color: lightgray; 
+}
+```
+
+Because we are adding borders to around the table and around the cells, we need to use the `border-collapse` property with a value of `collapse` to remove the double borders.
+
+The `.table-alternate-row tbody tr:nth-of-type(odd)` descendant selector selects every **odd numbered** (1, 3, 5...) `tr` element that is a **descendant** of `tbody` element that has a **parent** element with a class of `table-alternate-row`.
+
+You can find a comprehensive list of all the CSS selectors [here](https://www.w3schools.com/cssref/css_selectors.asp).
+
+7. Save your document
+
+8. View the changes to the page 2 layout in your browser
+
+Your table on page 2 should look like this:
+
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_700/v1588668570/web_9_vic9aj.png)
+***
 
 ![]()
 
