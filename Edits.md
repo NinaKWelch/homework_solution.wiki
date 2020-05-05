@@ -182,7 +182,7 @@ Your video on page 2 should look like this:
 
 1. Add a class of `table-alternate-row` to the `table` element on _page2.html_
 
-2. Replace the `div` that wraps the `table` element with a `section` element and give it an `id` of `poll` and class of classes of `flex-container`
+2. Replace the `div` that wraps the `table` element with a `section` element and give it an `id` of `poll` and class of `flex-container`
 
 3. Add a class of `text-center` to the `thead` element
 
