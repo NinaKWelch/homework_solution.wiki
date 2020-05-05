@@ -55,7 +55,7 @@ Noticed that the `href` attribute is a little different than in _index.html_. Th
 
 8. View the changes to the page 2 layout in your browser
 
-Now the changes should have taken place and your header and footer have the styles that were added earlier
+Now the changes should have taken place and your header and footer have the styles that were added earlier.
 
 ## Page 2 Hero 
 
