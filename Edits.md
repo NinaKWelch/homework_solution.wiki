@@ -4,7 +4,15 @@
 
 1. Copy the footer code from _index.html_ and use it to replace the footer on _page2.html_
 
-2. Copy the `header` and `nav` tags with classes from _index.html_ to _page2.html_ (don't replace the links though)
+2. Add the `container` class to your `main` element on _page2.html_
+
+```
+<main class="container">
+  //...
+</main>
+```
+
+3. Copy the `header` and `nav` tags with classes from _index.html_ to _page2.html_ (don't replace the links though)
 
 ```
 <header class="topbar">
@@ -18,13 +26,13 @@
 </header>
 ```
 
-3. Save your document
+4. Save your document
 
-4. View the changes to the page 2 layout in your browser
+5. View the changes to the page 2 layout in your browser
 
 You will notice that nothing has changed! This is because we haven't linked the stylesheet to _page2.html_ yet
 
-5. Add the link to stylesheet at the `head` of _page2.html_
+6. Add the link to stylesheet at the `head` of _page2.html_
 
 ```
 <head>
@@ -41,6 +49,30 @@ Noticed that the link is different than in _index.html_. There is an additional 
 
 - When the link starts with one period mark (`./`), it means that the file you are linking to is at the same folder that the document you are linking it from. For example, the path form _index.html_ to _main.css_ is **index.html > _css_ folder > main.css** because _index.html_ file and _css_ folder are both in the root folder
 
-- When the link starts with two period marks (`../`), it means that the file you are linking to is in a different folder and you have to go back one folder to establish a link. For example, the path form _page2.html_ to _index.html_ is **page2.html > _pages_ folder > _css_ folder > main.css** because _page2.html_ file is in the _pages_ folder
+- When the link starts with two period marks (`../`), it means that the file you are linking to is in a different folder and you have to go back one folder to establish a link. For example, the path form _page2.html_ to _main.css_ is **page2.html > _pages_ folder > _css_ folder > main.css** because _page2.html_ file is not in the root folder
  
-6. 
+7. Save your document
+
+8. View the changes to the page 2 layout in your browser
+
+Now the changes should have taken place and your header and footer have the styles that were added earlier
+
+## Page 2 Hero 
+
+1. Remove the `article` element, the `hr` element and the second `p` element form the hero on _page2.html_
+
+2. Wrap the `h2` element and the first `p` element inside a `div`
+
+3. Wrap this `div` inside another `div` with classes of `hero` and `hero-image`
+
+```
+<div class="hero hero-image">
+  <div>
+    <h2>Welcome to Page 2!</h2>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim nemo dolor consequatur fugit voluptatem facilis
+      saepe iure debitis distinctio cum libero atque laborum perferendis, officia quo quod eum, velit corrupti.
+    </p>
+  </div>
+</div>
+```
