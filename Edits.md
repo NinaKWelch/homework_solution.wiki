@@ -30,7 +30,7 @@
 
 5. View the changes to the page 2 layout in your browser
 
-You will notice that nothing has changed! This is because we haven't linked the stylesheet to _page2.html_ yet
+You will notice that nothing has changed! This is because we haven't linked the stylesheet to _page2.html_.
 
 6. Add the link to stylesheet at the `head` of _page2.html_
 
