@@ -157,7 +157,7 @@ The [figure](https://www.w3schools.com/tags/tag_figure.asp) is a semantic HTML t
 
 This is another way to build a gallery, but with **fixed** width and height for media elements. Because we are using [Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) for layout, we must prevent the flex sizing of child elements with `flex` property value of `none`.
 
-To make the video larger on tablet and larger screens, we can use media queries. Just remember to keep the right ratio.
+To make the video bigger on larger screens, we can use media queries. Just remember to keep the right ratio.
 
 ```
 /* LARGER SCREENS */
