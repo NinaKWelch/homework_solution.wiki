@@ -131,7 +131,7 @@ The `linear-gradient` value of `background-image` property adds a scrim over the
 </section><!-- end of media -->
 ```
 
-The [figure](https://www.w3schools.com/tags/tag_figure.asp) is semantic HTML tag and specifies self-contained content, like photos and videos.
+The [figure](https://www.w3schools.com/tags/tag_figure.asp) is a semantic HTML tag and specifies self-contained content, like photos and videos.
 
 4. Save your document
 
