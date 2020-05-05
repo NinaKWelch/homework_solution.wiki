@@ -106,9 +106,9 @@ Your page 2 should look like this:
 
 The image of a whale shark should now be in the background and if you narrow your browser window, the image should adjust without any changes to the height of the hero element.
 
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_450/v1588662720/web_7_pg8yfr.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_400/v1588662720/web_7_pg8yfr.png)
 
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_338/v1588662706/mobile_1_wgxder.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_300/v1588662706/mobile_1_wgxder.png)
 ***
 
 
