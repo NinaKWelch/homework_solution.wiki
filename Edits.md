@@ -32,7 +32,7 @@
 
 You will notice that nothing has changed! This is because we haven't linked the stylesheet to _page2.html_.
 
-6. Add the link to stylesheet at the `head` of _page2.html_
+6. Add the link to stylesheet to the `head` element on _page2.html_
 
 ```
 <head>
