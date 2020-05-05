@@ -104,9 +104,9 @@ Your page 2 should look like this:
 
 5. View the changes to the page 2 layout in your browser
 
-The image of a whale shark should now be in the background and if you narrow your browser window, the image should adjust without any changes to the height of the hero element.
+The image of a whale shark should now be in the background and if you narrow your browser window, the image will be responsive and the height of the hero will adjust with the text.
 
-![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_500/v1588662720/web_7_pg8yfr.png)![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_375/v1588662706/mobile_1_wgxder.png)
+![](https://res.cloudinary.com/ninaw/image/upload/c_scale,w_500/v1588662720/web_7_pg8yfr.png) ![](https://res.cloudinary.com/ninaw/image/upload/c_scale,h_375/v1588662706/mobile_1_wgxder.png)
 ***
 
 
