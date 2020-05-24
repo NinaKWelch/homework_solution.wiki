@@ -722,6 +722,10 @@ Your table on page 2 should look like this:
 ### That's it! Your homework is complete. Continue with some [extra features](https://github.com/NinaKWelch/homework_solution_extras/wiki)
 ***
 
+## Demo
+
+https://ninakwelch.github.io/homework_solution/
+
 ## Links
 
 - [completed index.html](https://github.com/NinaKWelch/homework_solution/blob/master/index.html)
